@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "claims": [
+    {
+      "target": "DistantWorlds.Types.EmpireMessage:RenderListHover(DistantWorlds.Types.Galaxy,DistantWorlds.Types.Empire,Stride.Graphics.SpriteBatch,Stride.Core.Mathematics.RectangleF,System.Int64,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Color,System.Single,Stride.Graphics.SpriteFont,Stride.Graphics.SpriteFont,System.Single,DistantWorlds.Types.EmpireMessage)",
+      "partner": "Settings Keeper",
+      "self": {
+        "hash": "9cc9ed4b41e1",
+        "facts": [
+          "prefix | observes | prio 200 | before [] | after [] | (Stride.Graphics.SpriteBatch spriteBatch, Stride.Core.Mathematics.RectangleF rectangle, Stride.Core.Mathematics.Color backColor, System.Boolean __runOriginal) -> System.Void"
+        ]
+      },
+      "other": {
+        "hash": "4ad2d73bd7b5",
+        "facts": [
+          "prefix | skips-original | prio 400 | before [] | after [] | (Stride.Core.Mathematics.RectangleF rectangle) -> System.Boolean"
+        ]
+      },
+      "reviewed": "2026-12-23"
+    },
+    {
+      "target": "DistantWorlds.Types.EmpireMessage:RenderListSummary(DistantWorlds.Types.Galaxy,DistantWorlds.Types.Empire,Stride.Graphics.SpriteBatch,Stride.Core.Mathematics.RectangleF,System.Int64,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Color,Stride.Core.Mathematics.Color,System.Single,DistantWorlds.Types.EmpireMessage)",
+      "partner": "Settings Keeper",
+      "self": {
+        "hash": "9cc9ed4b41e1",
+        "facts": [
+          "prefix | observes | prio 200 | before [] | after [] | (Stride.Graphics.SpriteBatch spriteBatch, Stride.Core.Mathematics.RectangleF rectangle, Stride.Core.Mathematics.Color backColor, System.Boolean __runOriginal) -> System.Void"
+        ]
+      },
+      "other": {
+        "hash": "4ad2d73bd7b5",
+        "facts": [
+          "prefix | skips-original | prio 400 | before [] | after [] | (Stride.Core.Mathematics.RectangleF rectangle) -> System.Boolean"
+        ]
+      },
+      "reviewed": "2026-12-23"
+    }
+  ]
+}

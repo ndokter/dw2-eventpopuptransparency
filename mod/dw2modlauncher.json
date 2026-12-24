@@ -1,0 +1,19 @@
+{
+  "uid": "e2010125-f765-4333-bc44-534b82d0af34",
+  "author": "Nanno",
+  "tags": [
+    "ui"
+  ],
+  "dependencies": [
+    {
+      "mod": "DW2 Mod Launcher",
+      "uid": "bd9cda6d-432e-4c46-aa02-bd63c7310670",
+      "workshopId": 3814179549,
+      "required": false,
+      "steamLink": true
+    }
+  ],
+  "hooksCoordinatedWith": [
+    "Settings Keeper@1.0.83"
+  ]
+}

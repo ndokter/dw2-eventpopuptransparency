@@ -1,0 +1,6 @@
+{
+  "Event popups": [
+    {"key": "OpacityPercent", "type": "int", "label": "Background opacity (%)", "description": "How much the dark background behind each event popup hides what is behind it. 0 is no background, as in the game, 100 hides everything. Takes effect the next time the game starts.", "min": 0, "max": 100, "default": 90},
+    {"key": "TintPercent", "type": "int", "label": "Color strength (%)", "description": "How strong the popups' own color is. The game uses 10. Higher is brighter, and above about 30 it gets glaring. The popup under the mouse is always 20 stronger. Takes effect the next time the game starts.", "min": 10, "max": 50, "default": 16}
+  ]
+}

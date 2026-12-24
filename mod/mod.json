@@ -1,0 +1,9 @@
+{
+  "displayName": "Event Popup Transparency",
+  "descriptionFile": "description.bbcode",
+  "shortDescription": "Make event popups at the right edge of the screen less transparent, so they are easier to read.",
+  "previewImage": "preview.png",
+  "version": "1.0.0",
+  "bundles": [],
+  "workshopId": 3862495227
+}

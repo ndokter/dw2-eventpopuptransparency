@@ -1,0 +1,9 @@
+## Unreleased
+
+## 1.0.0 (2026-12-24)
+- First release
+- Event popups at the right edge of the screen have a dark background, so they are easier to read
+- The popups' own color is slightly stronger
+- Setting for the background opacity (default 90%)
+- Setting for the color strength (default 16%, the game uses 10%)
+- Works together with Settings Keeper
