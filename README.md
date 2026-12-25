@@ -11,7 +11,7 @@ Change these in the mod's settings in the DW2 Mod Launcher. They take effect the
 | Setting | Default | What it does |
 | --- | --- | --- |
 | Background opacity (%) | 90 | How much the dark background hides what is behind the popup. 0 is no background, as in the game. |
-| Color strength (%) | 16 | How strong the popup's own color is. The game uses 10. |
+| Color strength (%) | 13 | How strong the popup's own color is. The game uses 10. |
 
 ## Requirements
 

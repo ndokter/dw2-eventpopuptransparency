@@ -68,7 +68,7 @@ public static class Tint
 {
     private const float GameNormal = 0.1f, GameHovered = 0.3f;
 
-    public static float Normal { get; private set; } = 0.16f;
+    public static float Normal { get; private set; } = 0.13f;
 
     // The same step up as Normal, so the popup under the mouse still stands out.
     public static float Hovered => Math.Min(1f, GameHovered + Normal - GameNormal);

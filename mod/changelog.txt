@@ -1,4 +1,6 @@
 ## Unreleased
+- Default color strength is now 13% (was 16%)
+- Shorter descriptions for both settings
 
 ## 1.0.0 (2026-12-24)
 - First release
